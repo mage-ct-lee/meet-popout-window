@@ -1,5 +1,5 @@
 {
-  "name": { "message": "Pop-out Window for Google Meet" },
-  "short_name": { "message": "Meet Pop-out" },
-  "description": { "message": "Moves every Google Meet meeting into a window of its own, with no tab strip, so screen recorders capture only the meeting." }
+  "name": { "message": "Meeting Pop-out Window (Meet, Zoom, Teams, Webex)" },
+  "short_name": { "message": "Meeting Pop-out" },
+  "description": { "message": "Moves Google Meet, Zoom, Teams and Webex web meetings into a window of their own, so screen recorders capture only the meeting." }
 }

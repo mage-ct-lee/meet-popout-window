@@ -1,5 +1,5 @@
 {
-  "name": { "message": "Meet 獨立視窗" },
-  "short_name": { "message": "Meet 獨立視窗" },
-  "description": { "message": "Google Meet 會議一律移到自己的視窗（沒有分頁列），讓通話錄影只錄會議畫面。" }
+  "name": { "message": "會議獨立視窗（Meet、Zoom、Teams、Webex）" },
+  "short_name": { "message": "會議獨立視窗" },
+  "description": { "message": "Google Meet、Zoom、Microsoft Teams、Webex 網頁版會議一律移到自己的視窗（沒有分頁列），讓通話錄影只錄會議畫面。" }
 }
