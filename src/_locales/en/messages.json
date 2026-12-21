@@ -1,0 +1,5 @@
+{
+  "name": { "message": "Pop-out Window for Google Meet" },
+  "short_name": { "message": "Meet Pop-out" },
+  "description": { "message": "Moves every Google Meet meeting into a window of its own, with no tab strip, so screen recorders capture only the meeting." }
+}
